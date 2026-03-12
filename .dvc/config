@@ -2,3 +2,6 @@
     remote = dagshub
 ['remote "dagshub"']
     url = https://dagshub.com/gugOfBoat/dvc-demo-lab.dvc
+    auth = basic
+    user = gugOfBoat
+    password = 1a46ec908ba8f273394fbbd2728b437f059c6804
